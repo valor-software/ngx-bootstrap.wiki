@@ -1,0 +1,1 @@
+* [Contributing](https://github.com/valor-software/ngx-bootstrap/blob/development/CONTRIBUTING.md)
